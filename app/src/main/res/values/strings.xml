@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Pratice7</string>
+    <string name="register_register">Регистрация</string>
+    <string name="register_help">Помощь</string>
+    <string name="register_login">Вход</string>
+    <string name="register_input_name">Введите ваше имя</string>
+    <string name="register_input_secondname">Введите вашу фамилию</string>
+    <string name="register_input_contact">Введите ваш контактный номер</string>
+    <string name="register_button_register">Зарегистрироваться</string>
+    <string name="register_agree">Согласен(-а) с условиями использования  и политикой конфидециальности</string>
+
+    <string name="main_hello1">Иван,</string>
+    <string name="main_hello2">приветствуем в нашем приложении</string>
+    <string name="main_recomendation_header">Предложения</string>
+    <string name="main_city1">Москва</string>
+    <string name="main_city2">Санкт-Питербург</string>
+    <string name="main_city3">Новосибирск</string>
+    <string name="main_city4">Владивосток</string>
+    <string name="main_moreinfo">Подробная информация</string>
+
+</resources>
